@@ -1,0 +1,324 @@
+:root {
+  --distanza-sezione: 2px;
+  --distanza-pulsante-audio: 1px;
+  --distanza-bordo-sopra: 7px;
+  --raggio-segnalibro: 3px;
+  --raggio-tab: 5px;
+  --raggio-sezione: 15px;
+  --tempo-transizione: 0.15s;
+  --color-gray-0: #fbfbfe !important;
+  --color-gray-10: #bbbbbb !important;
+  --color-gray-60: #7a7a88 !important;
+  --color-gray-62: #5b5b66 !important;
+  --color-gray-65: #414047 !important;
+  --color-gray-75: #2b2a33 !important;
+  --color-gray-77: #22222b !important;
+  --color-gray-80: #1c1b22 !important;
+  --color-purple-10: rgb(136 97 219 / 0.89) !important;
+  --color-purple-15: rgb(96 49 183 / 0.35) !important;
+  --color-purple-25: rgb(39 8 93 / 0.35) !important;
+
+  --border-radius-xsmall: var(--raggio-tab) !important;
+  --border-radius-small: var(--raggio-tab)  !important;
+  --border-radius-medium: var(--raggio-tab)  !important;
+  --border-radius-large: var(--raggio-tab) !important;
+  --border-radius-xlarge: var(--raggio-tab)  !important;
+  --border-radius-xxlarge: var(--raggio-tab)  !important;
+  --panel-border-radius: var(--raggio-tab) !important;
+  --border-radius-circle: var(--raggio-tab) !important;
+  --panel-subview-body-padding: var(--raggio-segnalibro) !important;
+
+  --toolbarbutton-border-radius: var(--raggio-segnalibro) !important;
+  --panel-border-radius: var(--raggio-sezione) !important;
+  --panel-menuitem-border-radius: var(--raggio-segnalibro) !important;
+  --popup-border-radius: var(--raggio-sezione) !important;
+
+  --chrome-content-separator-color: transparent !important;
+
+  --urlbar-border-radius: var(--raggio-tab) !important;
+  --urlbarview-border-radius: var(--raggio-tab) !important;
+
+  --toolbarbutton-icon-fill: var(--color-gray-0) !important;
+  --toolbarbutton-icon-fill-attention: var(--color-gray-0) !important;
+  --toolbarbutton-outline-color-selected: transparent !important;
+  --toolbarbutton-background-color-hover: var(--color-gray-62) !important;
+  --toolbarbutton-background-color-active: var(--color-gray-65) !important;
+  --toolbarbutton-outline-color: transparetn !important;
+  --tab-background-color-selected: var(--color-gray-75) !important;
+  --tab-border-color-selected-leading: transparent !important;
+  --tab-border-color-selected-trailing: transparent !important;
+
+  --panel-background-color: var(--color-gray-65) !important;
+  --panel-border-color: var(--color-gray-62) !important;
+  --panel-text-color: var(--color-gray-0) !important;
+
+  --border-color-deemphasized: none !important;
+
+  --box-shadow-color-darker-layer-1: var(--color-purple-15) !important;
+  --box-shadow-color-darker-layer-2: var(--color-purple-25) !important;
+  --box-shadow-color-lighter-layer-1: var(--color-purple-15) !important;
+  --box-shadow-color-lighter-layer-2: var(--color-purple-25) !important;
+
+  --button-background-color: transparent !important;
+  --button-background-color-hover: var(--color-gray-62) !important;
+  --button-background-color-active: var(--color-gray-60) !important;
+
+ --button-border-color: transparent !important;
+
+  --toolbox-text-color: var(--color-gray-0) !important;
+  --toolbox-text-color-current: var(--color-gray-10) !important;
+  --toolbox-text-color-inactive: var(--color-gray-62) !important;
+
+  --toolbar-background-color: var(--color-gray-75) !important;
+  --toolbar-text-color: var(--color-gray-0) !important;
+
+  --toolbar-field-background-color: var(--color-gray-80) !important;
+  --toolbar-field-background-color-focus: var(--color-gray-65) !important;
+  --toolbar-field-border-color: transparent !important;
+  --toolbar-field-border-color-focus: var(--color-purple-10) !important;
+  --toolbar-field-text-color: var(--color-gray-0) !important;
+  --toolbar-field-text-color-focus: var(--color-gray-0) !important;
+}
+
+:root:-moz-window-inactive {
+  --color-gray-0: var(--color-gray-10) !important;
+  --color-gray-75: var(--color-gray-77) !important;
+}
+
+* {
+  transition: background-color ease var(--tempo-transizione);
+}
+
+#commonDialogWindow{
+  background-color: var(--color-gray-77)!important;
+}
+
+#TabsToolbar .titlebar-spacer {
+  display: flex !important;
+}
+
+#TabsToolbar {
+  background-color: var(--color-gray-80) !important;
+  background-image: none !important;
+}
+
+#firefox-view-button {
+  background-color: var(--color-gray-80) !important;
+  border-radius: var(--raggio-tab) var(--raggio-tab) 0 0 !important;
+  margin: var(--distanza-bordo-sopra) 0 0 0 !important;
+}
+
+#firefox-view-button:hover {
+  background-color: var(--color-gray-77) !important;
+}
+
+#firefox-view-button[open] {
+  background-color: var(--color-gray-75) !important;
+}
+
+#tabs-newtab-button .toolbarbutton-icon,
+#firefox-view-button .toolbarbutton-icon {
+  border: none !important;
+  background-color: transparent !important;
+}
+
+.toolbarbutton-icon:hover {
+  background-color: transparent !important;
+}
+
+#tabs-newtab-button {
+  background-color: var(--color-gray-80) !important;
+  border-radius: var(--raggio-tab) var(--raggio-tab) 0 0 !important;
+  margin: var(--distanza-bordo-sopra) 0 0 var(--distanza-sezione) !important;
+}
+
+#tabs-newtab-button:hover {
+  background-color: var(--color-gray-77) !important;
+}
+
+.private-browsing-indicator-button .toolbarbutton-icon{
+  outline: none !important;
+}
+
+.tabbrowser-tab {
+  height: 40px !important;
+  margin-top: 7px !important;
+}
+
+.tabbrowser-tab .tab-background{
+  background-color: var(--color-gray-80) !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: var(--raggio-tab) var(--raggio-tab) 0 0 !important;
+}
+
+.tab-group-label {
+  margin: 7px 0 auto 0 !important;
+  line-height: 26px !important;
+}
+
+.tab-group-line {
+  opacity: 1;
+  transition:
+          opacity var(--tempo-transizione) ease,
+          display var(--tempo-transizione) allow-discrete;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-group-line {
+  opacity: 0;
+}
+
+.tab-group-label-container::after,
+.tab-group-overflow-count-container::after {
+  content: "" !important;
+  position: absolute !important;
+  background-color: var(--tab-group-line-color)!important;
+  opacity: 0!important;
+  transition: opacity var(--tempo-transizione) ease!important;
+  height: var(--tab-group-line-thickness);
+  inset: auto 0 var(--tab-group-line-toolbar-border-distance);
+  border-start-start-radius: 1px;
+  border-end-start-radius: 1px;
+}
+
+#tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group:not([collapsed]) > .tab-group-label-container::after,
+#tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group[hasactivetab] > .tab-group-label-container::after,
+#tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group:not([collapsed]) > .tab-group-overflow-count-container::after,
+#tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group[hasactivetab] > .tab-group-overflow-count-container::after,
+#tabbrowser-tabs[orient="vertical"] tab-group[hasactivetab][hasmultipletabs] > .tab-group-overflow-count-container::after {
+  opacity: 1!important;
+}
+
+.tabbrowser-tab:not([selected]):hover .tab-background {
+  background-color: var(--color-gray-77) !important;
+}
+
+.tabbrowser-tab[selected] .tab-background {
+  background-color: var(--color-gray-75) !important;
+}
+
+.tab-background {
+  background: transparent !important;
+}
+
+.tab-background[selected] {
+  outline-color: transparent !important;
+}
+
+.tab-audio-button {
+  order: 0;
+  padding: 0 var(--distanza-pulsante-audio) 0 var(--distanza-pulsante-audio);
+}
+
+.tab-close-button {
+    border-radius: var(--raggio-segnalibro) !important;
+}
+
+.tab-close-button:hover {
+    border-radius: var(--raggio-segnalibro) !important;
+}
+
+#navigator-toolbox {
+  background-color: var(--color-gray-80) !important;
+}
+#nav-bar {
+  background-color: var(--color-gray-75) !important;
+  padding: var(--distanza-sezione) !important;
+  padding-bottom: 0 !important;
+  border-radius: var(--raggio-sezione) var(--raggio-sezione) 0 0 !important;
+}
+
+.urlbar-background {
+  border-radius: var(--raggio-tab) !important;
+}
+
+.button-background,
+.secure,
+.identity-box-button,
+.identity-color-blue,
+#identity-icon-box,
+#star-button-box,
+#reader-mode-button,
+#picture-in-picture-button,
+#identity-box {
+  border-radius: var(--raggio-segnalibro) !important;
+}
+
+#identity-icon-box{
+  background-color: transparent !important;
+}
+
+#identity-permission-box:hover,
+#trust-icon-container:hover,
+#star-button-box:hover,
+#identity-icon-box:hover{
+  background-color: var(--color-gray-62) !important;
+}
+
+#identity-permission-box[open],
+#trust-icon-container[open],
+#star-button-box[open],
+#identity-icon-box[open] {
+  background-color: var(--color-gray-65) !important;
+}
+
+#userContext-icons {
+  height: var(--urlbar-basic-component-size) !important;
+}
+
+.urlbarView-row .urlbarView-url {
+  color: #0bcae9 !important;
+}
+
+#urlbar-input::selection,
+.urlbar-input::selection,
+.searchbar-textbox::selection,
+#urlbar-input:not(:focus)::selection,
+.urlbar-input:not(:focus)::selection,
+.searchbar-textbox:not(:focus-within)::selection {
+  background-color: #2e7183 !important;
+  color: #ffffff !important;
+  border-radius: var(--raggio-tab) !important;
+}
+
+#PersonalToolbar {
+  background-color: var(--color-gray-75) !important;
+  padding: var(--distanza-bordo-sopra) 0 var(--distanza-sezione) var(--distanza-bordo-sopra) !important;
+  padding-top: 0!important;
+  height: auto !important;
+  box-sizing: content-box;
+}
+
+#PlacesToolbarItems .bookmark-item{
+  border-radius: var(--raggio-segnalibro) !important;
+}
+
+.chrome-block,
+#tabbrowser-tabpanels> :not(.split-view-panel) .browserContainer {
+  border-radius: var(--raggio-sezione) var(--raggio-sezione) 0 0 !important;
+}
+
+#tabbrowser-tabbox {
+  background-color: var(--color-gray-75);
+}
+
+/* --- OPTIONAL --- */
+
+/* quick search among tabs button */
+#alltabs-button {
+  display: none !important;
+}
+
+/* search engine button */
+.searchmode-switcher {
+  display: none !important;
+}
+
+/* detach tab button */
+#taskbar-tabs-button {
+  display: none !important;
+}
