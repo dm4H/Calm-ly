@@ -18,7 +18,7 @@ A firefox CSS theme inspired by Firefox Nightly identity and pre-nova aesthetic
 ## Notes
 <img width="1579" height="1191" alt="Schede verticali" src="https://github.com/user-attachments/assets/491a8509-a148-4dfc-9ef7-55e5ca57514c" />
 
-While I attentioned **vertical tabs** I normally don't use them so the extensive tests where conducted on them, the same goes for more niche features that I don't use and may have forgotten to adapt to the theme. 
+While I attentioned **vertical tabs** I normally don't use them so the extensive tests where not conducted on them, the same goes for more niche features that I don't use and may have forgotten to adapt to the theme. 
 
 This theme was made and tested with the **window density** set to *normal*, I have no idea of how it will perform under others settings.
 
