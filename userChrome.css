@@ -1,4 +1,5 @@
 :root {
+
   --distanza-sezione: 2px;
   --distanza-pulsante-audio: 1px;
   --distanza-bordo-sopra: 7px;
@@ -6,6 +7,7 @@
   --raggio-tab: 5px;
   --raggio-sezione: 15px;
   --tempo-transizione: 0.15s;
+  --gap-icone: 8px;
   --color-gray-0: #fbfbfe !important;
   --color-gray-10: #bbbbbb !important;
   --color-gray-60: #7a7a88 !important;
@@ -14,71 +16,124 @@
   --color-gray-75: #2b2a33 !important;
   --color-gray-77: #22222b !important;
   --color-gray-80: #1c1b22 !important;
-  --color-purple-10: rgb(136 97 219 / 0.89) !important;
-  --color-purple-15: rgb(96 49 183 / 0.35) !important;
-  --color-purple-25: rgb(39 8 93 / 0.35) !important;
+  --color-purple-3: #e9e3ff !important;
+  --color-purple-4: #cdbbff !important;
+  --color-purple-5: #b89cff !important; 
+  --color-purple-10: rgb(136 97 219 / 0.89) !important; 
+  --color-purple-15: rgb(96 49 183 / 0.35) !important; 
+  --color-purple-25: rgb(39 8 93 / 0.35) !important; 
 
+  
+  --inactive-window-transition: var(--tempo-transizione) !important;
+
+  
+  --color-accent-primary: var(--color-purple-5) !important;
+
+  
   --border-radius-xsmall: var(--raggio-tab) !important;
   --border-radius-small: var(--raggio-tab)  !important;
   --border-radius-medium: var(--raggio-tab)  !important;
   --border-radius-large: var(--raggio-tab) !important;
   --border-radius-xlarge: var(--raggio-tab)  !important;
   --border-radius-xxlarge: var(--raggio-tab)  !important;
-  --panel-border-radius: var(--raggio-tab) !important;
   --border-radius-circle: var(--raggio-tab) !important;
   --panel-subview-body-padding: var(--raggio-segnalibro) !important;
 
+  
+  --inactive-titlebar-opacity: 100% !important;
+
+  
   --toolbarbutton-border-radius: var(--raggio-segnalibro) !important;
-  --panel-border-radius: var(--raggio-sezione) !important;
+  
+  --panel-border-radius: var(--raggio-tab) !important;
+  
   --panel-menuitem-border-radius: var(--raggio-segnalibro) !important;
+  
   --popup-border-radius: var(--raggio-sezione) !important;
 
+  
   --chrome-content-separator-color: transparent !important;
 
+  
   --urlbar-border-radius: var(--raggio-tab) !important;
+  
   --urlbarview-border-radius: var(--raggio-tab) !important;
 
+  
   --toolbarbutton-icon-fill: var(--color-gray-0) !important;
+  
   --toolbarbutton-icon-fill-attention: var(--color-gray-0) !important;
+  
   --toolbarbutton-outline-color-selected: transparent !important;
+  
   --toolbarbutton-background-color-hover: var(--color-gray-62) !important;
+  
   --toolbarbutton-background-color-active: var(--color-gray-65) !important;
+  
   --toolbarbutton-outline-color: transparetn !important;
+  
   --tab-background-color-selected: var(--color-gray-75) !important;
+  
   --tab-border-color-selected-leading: transparent !important;
+  
   --tab-border-color-selected-trailing: transparent !important;
 
+  
   --panel-background-color: var(--color-gray-65) !important;
+  
   --panel-border-color: var(--color-gray-62) !important;
+  
   --panel-text-color: var(--color-gray-0) !important;
 
+  
   --border-color-deemphasized: none !important;
 
+  
   --box-shadow-color-darker-layer-1: var(--color-purple-15) !important;
   --box-shadow-color-darker-layer-2: var(--color-purple-25) !important;
   --box-shadow-color-lighter-layer-1: var(--color-purple-15) !important;
   --box-shadow-color-lighter-layer-2: var(--color-purple-25) !important;
 
+  
   --button-background-color: transparent !important;
   --button-background-color-hover: var(--color-gray-62) !important;
   --button-background-color-active: var(--color-gray-60) !important;
 
+  
  --button-border-color: transparent !important;
 
+  
   --toolbox-text-color: var(--color-gray-0) !important;
+  
   --toolbox-text-color-current: var(--color-gray-10) !important;
+  
   --toolbox-text-color-inactive: var(--color-gray-62) !important;
 
+  
   --toolbar-background-color: var(--color-gray-75) !important;
+  
   --toolbar-text-color: var(--color-gray-0) !important;
 
+  
   --toolbar-field-background-color: var(--color-gray-80) !important;
+  
   --toolbar-field-background-color-focus: var(--color-gray-65) !important;
+  
   --toolbar-field-border-color: transparent !important;
+  
   --toolbar-field-border-color-focus: var(--color-purple-10) !important;
+  
   --toolbar-field-text-color: var(--color-gray-0) !important;
+  
   --toolbar-field-text-color-focus: var(--color-gray-0) !important;
+
+  
+  --button-background-color-destructive: var(--color-purple-5) !important;
+  --button-background-color-destructive-hover: var(--color-purple-4) !important;
+  --button-background-color-destructive-active: var(--color-purple-3) !important;
+
 }
+
 
 :root:-moz-window-inactive {
   --color-gray-0: var(--color-gray-10) !important;
@@ -86,21 +141,37 @@
 }
 
 * {
-  transition: background-color ease var(--tempo-transizione);
+  transition: background-color ease var(--tempo-transizione),
+  border-inline-start-color ease var(--tempo-transizione);
 }
+
+.browser-titlebar {
+  transition: opacity ease var(--tempo-transizione) !important;,
+}
+
+
+
 
 #commonDialogWindow{
   background-color: var(--color-gray-77)!important;
 }
 
+
 #TabsToolbar .titlebar-spacer {
   display: flex !important;
 }
+
+
+#alltabs-button {
+  display: none !important;
+}
+
 
 #TabsToolbar {
   background-color: var(--color-gray-80) !important;
   background-image: none !important;
 }
+
 
 #firefox-view-button {
   background-color: var(--color-gray-80) !important;
@@ -108,13 +179,16 @@
   margin: var(--distanza-bordo-sopra) 0 0 0 !important;
 }
 
+
 #firefox-view-button:hover {
   background-color: var(--color-gray-77) !important;
 }
 
+
 #firefox-view-button[open] {
   background-color: var(--color-gray-75) !important;
 }
+
 
 #tabs-newtab-button .toolbarbutton-icon,
 #firefox-view-button .toolbarbutton-icon {
@@ -122,9 +196,38 @@
   background-color: transparent !important;
 }
 
+
 .toolbarbutton-icon:hover {
   background-color: transparent !important;
 }
+
+
+#navigator-toolbox[tabs-hidden] #firefox-view-button{
+  background-color: var(--color-gray-75) !important;
+  margin: 0 !important;
+  transition: opacity ease var(--tempo-transizione) !important;
+}
+
+
+#nav-bar #firefox-view-button:hover .toolbarbutton-icon{
+  background-color: var(--color-gray-62) !important;
+}
+
+  
+.tabbrowser-tab[pinned="true"] {
+  width: 40px !important;
+}
+
+
+.tab-label-container[pinned="true"] {
+  display: none !important;
+}
+
+
+.tab-content {
+  justify-content: center !important;
+}
+
 
 #tabs-newtab-button {
   background-color: var(--color-gray-80) !important;
@@ -132,18 +235,24 @@
   margin: var(--distanza-bordo-sopra) 0 0 var(--distanza-sezione) !important;
 }
 
+
 #tabs-newtab-button:hover {
   background-color: var(--color-gray-77) !important;
 }
+
 
 .private-browsing-indicator-button .toolbarbutton-icon{
   outline: none !important;
 }
 
+
+
+
 .tabbrowser-tab {
   height: 40px !important;
   margin-top: 7px !important;
 }
+
 
 .tabbrowser-tab .tab-background{
   background-color: var(--color-gray-80) !important;
@@ -152,10 +261,89 @@
   border-radius: var(--raggio-tab) var(--raggio-tab) 0 0 !important;
 }
 
+
+#tabbrowser-tabs:is([orient="vertical"]) .tab-background{
+  border-radius: 0 !important;
+}
+
+
+#tabbrowser-tabs:is([orient="vertical"]) #tabs-newtab-button {
+  margin: 0 !important;
+  margin-top: var(--distanza-bordo-sopra) !important;
+  border-radius: 0 !important;
+  width: 100%;
+}
+
+
+#tabbrowser-tabs:is([orient="vertical"]) .tabbrowser-tab{
+  margin-top: 0 !important;
+}
+
+
+#tabbrowser-tabs:is([orient="vertical"]) .tab-background,
+#tabbrowser-tabs:is([orient="vertical"]) .tab-content{
+  margin-top: var(--distanza-bordo-sopra) !important;
+}
+
+.tab-group-label-container {
+  #tabbrowser-tabs[orient="vertical"] & {
+    margin-block-start: var(--distanza-bordo-sopra) !important;
+    margin-block-end: 0 !important;
+  }
+}
+
+
+#tabbrowser-tabs[orient="vertical"] {
+  &:not([expanded]) {
+    & .tabbrowser-tab[pinned] {
+      width: 100% !important;
+    }
+  }
+}
+
+
+scrollbox[orient="vertical"] {
+  margin-bottom: var(--distanza-sezione) !important;
+
+    > * {
+      justify-content: start !important;
+      grid-auto-rows: auto !important;
+  }
+}
+
+
+#tabbrowser-tabs[expanded=""] #pinned-tabs-container[orient="vertical"] .tab-background{
+  border-radius: var(--raggio-tab) !important;
+}
+
+
+.tab-group-label-container {
+  #tabbrowser-tabs[orient="vertical"] tab-group:not([collapsed]) > &::after, #tabbrowser-tabs[orient="vertical"] tab-group[collapsed][hasactivetab]:not([movingtabgroup]) > &::after {
+    width: 0 !important;
+  }
+}
+
+
+#tabbrowser-tabs[orient="vertical"] .tab-context-line{
+  margin-bottom: calc(var(--distanza-bordo-sopra) + 1px) !important;
+}
+
+
+#tabbrowser-arrowscrollbox[orient="vertical"] {
+  padding-top: var(--distanza-bordo-sopra) !important;
+}
+
+
+#tabbrowser-arrowscrollbox[orient="vertical"] > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button, #vertical-tabs-newtab-button {
+  width: 100% !important;
+}
+
+
 .tab-group-label {
-  margin: 7px 0 auto 0 !important;
+  margin: var(--distanza-bordo-sopra) 0 auto 0 !important;
   line-height: 26px !important;
 }
+
 
 .tab-group-line {
   opacity: 1;
@@ -168,9 +356,11 @@
   }
 }
 
+
 tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-group-line {
   opacity: 0;
 }
+
 
 .tab-group-label-container::after,
 .tab-group-overflow-count-container::after {
@@ -185,6 +375,7 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
   border-end-start-radius: 1px;
 }
 
+
 #tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group:not([collapsed]) > .tab-group-label-container::after,
 #tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group[hasactivetab] > .tab-group-label-container::after,
 #tabbrowser-tabs:is([orient="horizontal"], [orient="vertical"]:not([expanded])) tab-group:not([collapsed]) > .tab-group-overflow-count-container::after,
@@ -193,38 +384,136 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
   opacity: 1!important;
 }
 
+
 .tabbrowser-tab:not([selected]):hover .tab-background {
   background-color: var(--color-gray-77) !important;
 }
+
 
 .tabbrowser-tab[selected] .tab-background {
   background-color: var(--color-gray-75) !important;
 }
 
+
 .tab-background {
   background: transparent !important;
 }
 
+
 .tab-background[selected] {
   outline-color: transparent !important;
 }
+
 
 .tab-audio-button {
   order: 0;
   padding: 0 var(--distanza-pulsante-audio) 0 var(--distanza-pulsante-audio);
 }
 
+
 .tab-close-button {
     border-radius: var(--raggio-segnalibro) !important;
 }
+
 
 .tab-close-button:hover {
     border-radius: var(--raggio-segnalibro) !important;
 }
 
+
+.tab-background {
+  &[multiselected] {
+    outline-color: transparent !important;
+    border: 2px solid var(--color-purple-10) !important;
+    border-bottom-style: hidden !important;
+  }
+}
+
+
+#tabbrowser-tabs[orient="horizontal"] tab-split-view-wrapper {
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+}
+
+
+#tabbrowser-tabs[orient="horizontal"] tab-split-view-wrapper {
+  & .tabbrowser-tab {
+    margin-block: 0 !important;
+    padding-block: 0 !important;
+    height: 38px !important;
+  }
+}
+
+#tabbrowser-tabs[orient="horizontal"] tab-split-view-wrapper {
+  margin-block-start: 7px !important;
+}
+
+
+#tabbrowser-tabs tab-split-view-wrapper {
+  background-color: transparent !important;
+  border-radius: var(--raggio-tab) var(--raggio-tab) 0 0 !important;
+  border: 2px solid transparent !important;
+  border-bottom-style: hidden !important;
+
+  transition: border-color ease var(--tempo-transizione) !important;
+
+
+  &[hasactivetab] {
+    background-color: transparent !important;
+  }
+}
+
+
+#tabbrowser-tabs tab-split-view-wrapper:hover {
+  background-color: transparent !important;
+  border-color: var(--color-purple-10) !important;
+}
+
+
+#tabbrowser-tabs tab-split-view-wrapper {
+  &:not([hasactivetab]) .tabbrowser-tab:last-child > .tab-stack {
+    border-inline-start-color: var(--color-gray-75) !important;
+    border-inline-width: 2px !important;
+  }
+}
+
+
+#tabbrowser-tabs tab-split-view-wrapper {
+  .tabbrowser-tab:last-child > .tab-stack {
+    border-inline-start-color: var(--color-purple-15) !important;
+    border-inline-width: 2px !important;
+  }
+}
+
+
+#tabbrowser-tabs tab-split-view-wrapper:hover {
+  .tabbrowser-tab:last-child > .tab-stack {
+    border-inline-start-color: var(--color-purple-10) !important;
+  }
+}
+
+
+.tabbrowser-tab,
+tab-split-view-wrapper {
+  top: 0;
+  transition: top ease var(--tempo-transizione);
+}
+
+.tabbrowser-tab[dragtarget],
+tab-split-view-wrapper[dragtarget] {
+  top: 6px !important;
+}
+
+
+
+
 #navigator-toolbox {
   background-color: var(--color-gray-80) !important;
 }
+
+
+
+
 #nav-bar {
   background-color: var(--color-gray-75) !important;
   padding: var(--distanza-sezione) !important;
@@ -232,9 +521,11 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
   border-radius: var(--raggio-sezione) var(--raggio-sezione) 0 0 !important;
 }
 
+
 .urlbar-background {
   border-radius: var(--raggio-tab) !important;
 }
+
 
 .button-background,
 .secure,
@@ -243,14 +534,22 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
 #identity-icon-box,
 #star-button-box,
 #reader-mode-button,
+#split-view-button,
 #picture-in-picture-button,
 #identity-box {
   border-radius: var(--raggio-segnalibro) !important;
 }
 
+
+.searchmode-switcher {
+  display: none !important;
+}
+
+
 #identity-icon-box{
   background-color: transparent !important;
 }
+
 
 #identity-permission-box:hover,
 #trust-icon-container:hover,
@@ -259,6 +558,7 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
   background-color: var(--color-gray-62) !important;
 }
 
+
 #identity-permission-box[open],
 #trust-icon-container[open],
 #star-button-box[open],
@@ -266,13 +566,21 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
   background-color: var(--color-gray-65) !important;
 }
 
+
+#taskbar-tabs-button {
+  display: none !important;
+}
+
+
 #userContext-icons {
   height: var(--urlbar-basic-component-size) !important;
 }
 
+
 .urlbarView-row .urlbarView-url {
-  color: #0bcae9 !important;
+  color: var(--color-purple-5) !important;
 }
+
 
 #urlbar-input::selection,
 .urlbar-input::selection,
@@ -280,10 +588,71 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
 #urlbar-input:not(:focus)::selection,
 .urlbar-input:not(:focus)::selection,
 .searchbar-textbox:not(:focus-within)::selection {
-  background-color: #2e7183 !important;
+  background-color: var(--color-purple-10) !important;
   color: #ffffff !important;
   border-radius: var(--raggio-tab) !important;
 }
+
+
+.urlbar-background {
+  .urlbar[popover-open] > & {
+    box-shadow: none !important;
+    inset-block: -6px !important;
+    inset-block-end: -24px !important;
+  }
+}
+
+
+.urlbar {
+  --urlbar-input-container-outline-open-focused: none !important;
+  --urlbar-input-container-outline-offset-open: 0 !important;
+}
+
+.urlbar > * {
+  transition: background-color 0s;
+}
+
+
+.urlbar-input-container {
+  border-bottom: 2px solid transparent !important;
+  .urlbar[popover-open][focused] > &, .urlbar[focused] > & {
+    border-radius: var(--raggio-tab) var(--raggio-tab) 0 0 !important;
+    border-bottom: 2px solid var(--color-purple-10) !important;
+    background-color: var(--color-gray-80) !important;
+  }
+}
+
+.urlbar-background {
+  border-bottom: 2px solid transparent !important;
+}
+
+.urlbar[focused] > .urlbar-background {
+  outline: none !important;
+  border-color: transparent !important;
+}
+
+
+.urlbarView-background {
+  box-shadow: none !important;
+}
+
+
+.urlbarView:popover-open .urlbarView-background {
+  animation: urlbar-reveal ease var(--tempo-transizione);
+}
+
+@keyframes urlbar-reveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+
 
 #PersonalToolbar {
   background-color: var(--color-gray-75) !important;
@@ -293,32 +662,253 @@ tab-group[collapsed] .tabbrowser-tab:not(:has(.tab-content[selected])) .tab-grou
   box-sizing: content-box;
 }
 
+
 #PlacesToolbarItems .bookmark-item{
   border-radius: var(--raggio-segnalibro) !important;
 }
 
+
+
+
+#browser {
+  background-color: var(--color-gray-75) !important;
+}
+
+
 .chrome-block,
 #tabbrowser-tabpanels> :not(.split-view-panel) .browserContainer {
   border-radius: var(--raggio-sezione) var(--raggio-sezione) 0 0 !important;
+  border-inline-start: 0 !important;
 }
+
 
 #tabbrowser-tabbox {
   background-color: var(--color-gray-75);
 }
 
-/* --- OPTIONAL --- */
 
-/* quick search among tabs button */
-#alltabs-button {
-  display: none !important;
+
+#sidebar-container{
+  background-color: var(--color-gray-75) !important;
 }
 
-/* search engine button */
-.searchmode-switcher {
-  display: none !important;
+
+#vertical-tabs {
+  background-color: var(--color-gray-80) !important;
+  border-radius: var(--raggio-sezione) !important;
 }
 
-/* detach tab button */
-#taskbar-tabs-button {
-  display: none !important;
+.buttons-wrapper {
+  border-radius: var(--raggio-sezione) var(--raggio-sezione) 0 0  !important;
+  overflow-clip-margin: 0 !important;
+}
+
+
+.tools-and-extensions {
+  background-color: var(--color-gray-80) !important;
+  border-radius: var(--raggio-sezione) var(--raggio-sezione) 0 0 !important;
+}
+
+
+.tools-and-extensions[overflowing="true"] {
+  overflow: hidden !important;
+}
+
+
+.tools-and-extensions[orientation="horizontal"] {
+  gap: var(--gap-icone) !important;
+  padding-inline: 0 !important;
+  padding-block-end: 0 !important;
+  padding: var(--gap-icone) !important;
+  width: 100% !important;
+}
+
+.tools-and-extensions[orientation="vertical"] {
+  background-color: transparent !important;
+}
+
+
+.button-background {
+  border-color: transparent !important;
+}
+
+
+.sidebar-splitter {
+  background-color: var(--color-gray-75) !important;
+  margin: 0 var(--distanza-pulsante-audio) 0 var(--distanza-pulsante-audio) !important;
+  transition: background-color ease var(--tempo-transizione) !important;
+}
+
+
+#sidebar-box {
+  background-color: var(--color-gray-80) !important;
+  border-radius: var(--raggio-sezione) !important;
+}
+
+#navigator-toolbox[tabs-hidden] {
+  background-color: var(--color-gray-75) !important;
+}
+
+
+#tabbrowser-tabs[orient="vertical"] {
+  &:not([expanded]) {
+    & .tab-background {
+      width: auto !important;
+    }
+  }
+}
+
+
+#tabbrowser-tabs[orient="vertical"] {
+
+  gap: 0 !important;
+
+  &:not([expanded]) {
+    & .tab-close-button {
+      left: 70% !important;
+    }
+  }
+}
+
+
+#vertical-pinned-tabs-splitter {
+  background-image: none !important;
+  background-color: var(--color-gray-75) !important;
+  border-radius: var(--raggio-sezione) !important;
+}
+
+
+toolbar .toolbarbutton-1 {
+  &:not([disabled]) {
+    &:is([open], [checked]) > :is(.toolbarbutton-badge-stack) {
+      background-color: transparent !important;
+    }
+  }
+}
+
+
+#sidebar-button:hover .toolbarbutton-badge-stack {
+      background-color: var(--color-gray-62) !important;
+}
+
+
+arrowscrollbox[orient="vertical"] .tab-group-label {
+  margin: 0 !important;
+}
+
+
+arrowscrollbox[orient="vertical"] .tab-group-label-hover-highlight{
+  height: auto !important;
+}
+
+
+.tab-group-label-hover-highlight {
+  tab-group[collapsed]:not([movingtabgroup]) &:hover, tab-group[previewpanelactive] & {
+    @media -moz-pref("browser.nova.enabled") {
+      #tabbrowser-tabs[orient="vertical"][expanded] & {
+        background-color: transparent !important;
+      }
+    }
+  }
+}
+
+
+#tabbrowser-tabs[orient="vertical"] .tabbrowser-tab[aria-hidden="true"] {
+  animation: nascondi-tab var(--tempo-transizione) ease forwards;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+
+@keyframes nascondi-tab {
+  from {
+    opacity: 1;
+    max-height: var(--tab-min-height, 36px);
+  }
+  to {
+    opacity: 0;
+    max-height: 0;
+    min-height: 0;
+    margin-block: 0;
+    padding-block: 0;
+    display: none;
+  }
+}
+
+
+#tabbrowser-tabs[orient="vertical"] tab-group .tabbrowser-tab:not([aria-hidden="true"]) {
+  animation: mostra-tab var(--tempo-transizione) ease backwards;
+
+  &:nth-child(2) { animation-delay: 40ms; }
+  &:nth-child(3) { animation-delay: 80ms; }
+  &:nth-child(4) { animation-delay: 120ms; }
+  &:nth-child(5) { animation-delay: 160ms; }
+  &:nth-child(6) { animation-delay: 200ms; }
+  &:nth-child(7) { animation-delay: 240ms; }
+  &:nth-child(n+8) { animation-delay: 280ms; }
+}
+
+
+@keyframes mostra-tab {
+  from {
+    opacity: 0;
+    max-height: 0;
+    min-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: var(--tab-min-height, 36px);
+  }
+}
+
+
+#sidebar-tools-and-extensions-splitter{
+  margin-block-end: 0 !important;
+}
+
+
+
+.subviewbutton {
+  margin: 0 !important;
+}
+
+
+#appMenu-popup panelview {
+  width: 24em !important;
+}
+
+
+#protections-popup-mainView .subviewbutton-nav:not(.notFound), .widget-overflow-list .subviewbutton-nav, .PanelUI-subView .subviewbutton-nav, .tab-preview-add-note.subviewbutton-nav {
+  &::after {
+    fill-opacity: 1 !important;
+    color: var(--color-gray-10) !important;
+  }
+}
+
+
+.subviewbutton {
+  &[shortcut]:not([disabled])::after {
+    color: var(--color-gray-10) !important;
+  }
+}
+
+
+#appMenu-multiView{
+  padding: var(--distanza-sezione) !important;
+}
+
+
+
+#SanitizeDialog {
+  background-color: var(--color-gray-65) !important;
+}
+
+
+.dialogBox {
+
+  border: 1px solid var(--panel-border-color);
+
+  &:not(.spotlightBox) {
+    box-shadow: none !important;
+  }
 }
